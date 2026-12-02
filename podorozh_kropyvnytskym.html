@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подорож Кропивницьким</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7f2;color:#26352e;line-height:1.65}
+header{min-height:330px;padding:70px 20px;text-align:center;color:white;background:linear-gradient(135deg,rgba(20,65,54,.88),rgba(38,112,86,.78)),linear-gradient(45deg,#386b58,#a5b99b)}
+header h1{font-size:clamp(34px,6vw,58px);margin:12px 0}
+header p{font-size:19px;max-width:720px;margin:0 auto}
+.tag{display:inline-block;padding:7px 15px;border:1px solid #ffffff88;border-radius:30px;font-size:14px;letter-spacing:1px}
+main{width:min(1050px,92%);margin:35px auto 55px}
+.intro{background:white;padding:26px 30px;border-radius:18px;box-shadow:0 8px 25px #294b3512;margin-bottom:28px}
+h2{color:#28634c;font-size:28px;margin:0 0 18px}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border-radius:17px;overflow:hidden;box-shadow:0 8px 25px #294b3512}
+.visual{height:155px;display:flex;align-items:center;justify-content:center;font-size:65px;background:linear-gradient(135deg,#dce9d8,#a9c5ad)}
+.card:nth-child(2) .visual{background:linear-gradient(135deg,#e1efd9,#8fb58d)}
+.card:nth-child(3) .visual{background:linear-gradient(135deg,#e8e2d2,#c5b18d)}
+.card-content{padding:20px}
+h3{margin:0 0 10px;color:#315f49;font-size:21px}
+.card p{margin:0;color:#526158}
+.invite{margin-top:28px;text-align:center;padding:34px 22px;border-radius:18px;background:#e2eddf}
+.invite h2{margin-bottom:8px}
+a{display:inline-block;margin-top:12px;background:#28634c;color:white;text-decoration:none;padding:12px 20px;border-radius:25px;font-weight:bold}
+a:hover{background:#1d4c39}
+footer{text-align:center;padding:22px;color:#718078;font-size:14px}
+@media(max-width:760px){.places{grid-template-columns:1fr}.card{display:grid;grid-template-columns:115px 1fr}.visual{height:100%;min-height:150px;font-size:48px}.card-content{padding:16px}header{min-height:280px;padding:55px 18px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">МІСТО З ІСТОРІЄЮ ТА ХАРАКТЕРОМ</span>
+  <h1>Вітаю у Кропивницькому!</h1>
+  <p>Запрошую познайомитися з нашим містом, його цікавими місцями, культурою та затишною атмосферою.</p>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Наше місто</h2>
+    <p>Кропивницький — місто з цікавою історією, красивими місцями та багатою культурою. Тут можна побачити пам’ятки архітектури, відпочити серед природи й дізнатися більше про минуле України. Кожен куточок міста має свою особливу атмосферу.</p>
+  </section>
+
+  <h2>Цікаві місця міста</h2>
+  <section class="places">
+    <article class="card">
+      <div class="visual" aria-hidden="true">🎭</div>
+      <div class="card-content">
+        <h3>Театр імені Марка Кропивницького</h3>
+        <p>Один із символів театрального життя України. Театр має важливе значення для розвитку української культури та мистецтва.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="visual" aria-hidden="true">🌳</div>
+      <div class="card-content">
+        <h3>Дендропарк</h3>
+        <p>Чудове місце для прогулянок і відпочинку. Тут можна помилуватися природою та провести час із друзями або родиною.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="visual" aria-hidden="true">🏛️</div>
+      <div class="card-content">
+        <h3>Фортечні вали</h3>
+        <p>Історичне місце, пов’язане з минулим міста. Воно нагадує про давню історію Кропивницького.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="invite">
+    <h2>Запрошую до Кропивницького!</h2>
+    <p>Відкрий для себе цікаві куточки нашого міста та відчуй його особливу атмосферу.</p>
+    <a href="https://uk.wikipedia.org/wiki/Кропивницький" target="_blank" rel="noopener noreferrer">Дізнатися більше про місто</a>
+  </section>
+</main>
+
+<footer>Кропивницький — місто, яке варто пізнати 💚</footer>
+</body>
+</html>
